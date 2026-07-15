@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import Anthropic from "@anthropic-ai/sdk";
+import Anthropic from "@/lib/openrouter-client";
 import type { ProjectIdea } from "@/types/crm";
 
 export async function POST(req: NextRequest) {

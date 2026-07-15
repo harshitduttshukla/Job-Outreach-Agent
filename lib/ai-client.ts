@@ -13,7 +13,7 @@
  * No emails are ever generated or fabricated.
  */
 
-import Anthropic from "@anthropic-ai/sdk";
+import Anthropic from "./openrouter-client";
 import type { Application, ReplyClassification } from "@/types/crm";
 
 export type JobType = "internship" | "fulltime";

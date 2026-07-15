@@ -326,7 +326,7 @@ export function ProjectsTab({
   // ── Step 1: Generate ideas ────────────────────────────────────────────────
 
   const handleGenerateIdeas = async () => {
-    if (!apiKey)         { onShowToast("Add Anthropic API key in Settings."); return; }
+    if (!apiKey)         { onShowToast("Add OpenRouter or Gemini API key in Settings."); return; }
     if (!domains.length) { onShowToast("Add at least one domain."); return; }
     setLoading(true);
     setLoadingMsg("Generating project ideas inspired by top research...");
@@ -406,7 +406,7 @@ export function ProjectsTab({
   // ── Step 3: Find professors ───────────────────────────────────────────────
 
   const handleFindProfessors = async (college: string) => {
-    if (!apiKey)              { onShowToast("Add Anthropic API key in Settings."); return; }
+    if (!apiKey)              { onShowToast("Add OpenRouter or Gemini API key in Settings."); return; }
     if (!generatedAbstract)   { onShowToast("Generate the abstract first (Step 2)."); return; }
     setLoading(true);
     setLoadingMsg(`Finding professors at ${college}...`);

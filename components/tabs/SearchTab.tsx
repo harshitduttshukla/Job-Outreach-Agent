@@ -131,7 +131,7 @@ export function SearchTab({
   const [stage,        setStage]        = useState("");
 
   const handleSearch = async () => {
-    if (!apiKey)     { onShowToast("Add your Anthropic API key in Settings."); return; }
+    if (!apiKey)     { onShowToast("Add your OpenRouter or Gemini API key in Settings."); return; }
     if (!resumeText) { onShowToast("Upload your resume in Settings first."); return; }
     setLoading(true);
     setLeads([]);
@@ -295,7 +295,7 @@ export function SearchTab({
           <Building2 size={36} className="opacity-20" />
           <p className="text-sm">Click Search Jobs to find recently funded opportunities</p>
           {!resumeText && <p className="text-xs text-amber-400">Upload your resume in Settings first</p>}
-          {!apiKey    && <p className="text-xs text-red-400">Add your Anthropic API key in Settings</p>}
+          {!apiKey    && <p className="text-xs text-red-400">Add your OpenRouter or Gemini API key in Settings</p>}
         </div>
       )}
     </div>

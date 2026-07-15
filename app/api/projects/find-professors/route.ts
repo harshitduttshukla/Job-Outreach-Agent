@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import Anthropic from "@anthropic-ai/sdk";
+import Anthropic from "@/lib/openrouter-client";
 import type { Professor } from "@/types/crm";
 
 // ─── Email extractor (handles all Indian college obfuscation) ──────────────

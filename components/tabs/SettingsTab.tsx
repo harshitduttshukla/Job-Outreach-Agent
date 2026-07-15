@@ -108,8 +108,8 @@ export function SettingsTab({
         </details>
       </Section>
 
-      {/* Anthropic */}
-      <Section title="Anthropic API Key" icon={Key}>
+      {/* OpenRouter / Gemini */}
+      <Section title="OpenRouter / Gemini API Key" icon={Key}>
         <label className="block text-xs text-zinc-500 mb-1.5">
           Used for: email generation, reply analysis, follow-up drafting, lead matching, project ideation, abstract writing, professor email drafting
         </label>
@@ -118,7 +118,7 @@ export function SettingsTab({
             type={showAnth ? "text" : "password"}
             value={apiKey}
             onChange={(e) => onApiKeyChange(e.target.value)}
-            placeholder="sk-ant-api03-..."
+            placeholder="sk-or-v1-... or AQ. / AIzaSy..."
             className={`${inp} pr-10`}
           />
           <button type="button" onClick={() => setShowAnth(v => !v)}
@@ -128,13 +128,13 @@ export function SettingsTab({
         </div>
         <p className="text-xs text-zinc-600 mt-1">
           Get yours at{" "}
-          <a href="https://console.anthropic.com" target="_blank" rel="noopener noreferrer" className="text-violet-400 hover:underline">
-            console.anthropic.com
+          <a href="https://openrouter.ai" target="_blank" rel="noopener noreferrer" className="text-violet-400 hover:underline">
+            openrouter.ai
           </a>
         </p>
         {apiKey && (
           <p className="text-xs text-emerald-400 mt-1 flex items-center gap-1">
-            <CheckCircle size={11} /> API key set
+            <CheckCircle size={11} /> API key set ({apiKey.startsWith("AIza") || apiKey.startsWith("AQ.") ? "Gemini" : "OpenRouter"})
           </p>
         )}
       </Section>

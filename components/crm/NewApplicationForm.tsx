@@ -135,7 +135,7 @@ export function NewApplicationForm({
             )}
             {!apiKey && (
               <p className="text-xs text-red-400">
-                ⚠️ Enter your Anthropic API key to use AI generation.
+                ⚠️ Enter your OpenRouter or Gemini API key to use AI generation.
               </p>
             )}
           </>
